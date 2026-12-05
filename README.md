@@ -1,5 +1,14 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Anselmus+William+Putra+Adji+%F0%9F%91%8B;Cyber+Security+Undergraduate+%40+BINUS+University;Business+Intelligence+%26+FinTech+Enthusiast" alt="Typing SVG" />
+  
+  <p>
+    <a href="[LINK_PORTFOLIO_VERCEL_ANDA]"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+    <a href="[LINK_LINKEDIN_ANDA]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:[EMAIL_ANDA]"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  </p>
+</div>
 
+Computer Science undergraduate at Bina Nusantara University specializing in Cyber Security, with a strong focus on Business Intelligence and secure system architecture within the FinTech sector. Skilled in leveraging database management, data modeling, and analytical tools to transform raw operational data into actionable, compliant business insights. Proven ability to solve complex technical and risk challenges through academic research, security audits, and technology competitions.
 <!--
 **Lachrymousee/Lachrymousee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
