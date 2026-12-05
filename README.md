@@ -2,9 +2,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Anselmus+William+Putra+Adji+%F0%9F%91%8B;Cyber+Security+Undergraduate+%40+BINUS+University;Business+Intelligence+%26+FinTech+Enthusiast" alt="Typing SVG" />
   
   <p>
-    <a href="[LINK_PORTFOLIO_VERCEL_ANDA]"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-    <a href="[LINK_LINKEDIN_ANDA]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:[EMAIL_ANDA]"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://linktr.ee/anselmus_william"><img width="512" height="512" src="https://github.com/user-attachments/assets/f4e5a1cf-d7e3-4b37-97c9-15ea6de85bc7" alt="LinkTree"/></a>
+    <a href="https://www.linkedin.com/in/anselmus-william/"><img width="512" height="512" src="https://github.com/user-attachments/assets/cdedf9f8-e86b-4fde-a07e-05ce701a863e" alt="LinkedIn"/></a>
+    <a href="mailto:anselmuswpa@gmail.com"><img width="48" height="48" src="https://github.com/user-attachments/assets/5641b8ce-45b5-4fba-b11a-68a34de19dbe" alt="Email"/></a>
   </p>
 </div>
 
